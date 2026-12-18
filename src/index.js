@@ -111,7 +111,7 @@ function shell(title, body, script) {
 <style>${CSS}</style><script>${THEME_JS}<\/script></head><body>${body}<script>${script || ''}<\/script></body></html>`;
 }
 
-const HEADER = `<header><div class="wrap nav"><a href="/" style="display:flex;gap:12px;align-items:center"><span class="logo">🧭</span><span class="brand">快捷导航<small>CCO · 好站直达</small></span></a><span class="sp"></span><button class="iconbtn" id="themeBtn" title="切换深色模式" onclick="toggleTheme()">🌙</button><a class="loginbtn" href="/admin">登录</a></div></header>`;
+const HEADER = `<header><div class="wrap nav"><a href="/" style="display:flex;gap:12px;align-items:center"><span class="logo">🧭</span><span class="brand">快捷导航<small>好站直达</small></span></a><span class="sp"></span><button class="iconbtn" id="themeBtn" title="切换深色模式" onclick="toggleTheme()">🌙</button><a class="loginbtn" href="/admin">登录</a></div></header>`;
 
 const HOME_JS = `
 var DATA={groups:[],sites:[]};
