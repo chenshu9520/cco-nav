@@ -126,7 +126,7 @@ function render(){
   total+=sites.length;
   if(q&&!sites.length)return '';
   var cards=sites.length?sites.map(function(s){
-   return '<a class="card" href="'+esc(s.url)+'" target="_blank" rel="noopener"><span class="fav"><img src="'+esc(fav(s.url,s.icon))+'" alt="" onerror="this.parentNode.textContent=\''+esc((s.name||'?')[0])+'\'"></span><span><b>'+esc(s.name)+'</b><p>'+esc(s.description)+'</p></span></a>'}).join('')
+   return '<a class="card" href="'+esc(s.url)+'" target="_blank" rel="noopener"><span class="fav"><img src="'+esc(fav(s.url,s.icon))+'" alt="" data-l="'+esc((s.name||'?')[0])+'" onerror="this.parentNode.textContent=this.dataset.l"></span><span><b>'+esc(s.name)+'</b><p>'+esc(s.description)+'</p></span></a>'}).join('')
    :'<div class="empty">这个分组还没有站点，登录后台添加。</div>';
   return '<section id="g'+g.id+'"><div class="ghead"><span class="gicon">'+esc(g.icon)+'</span><h2>'+esc(g.name)+'</h2><span class="count">'+sites.length+' 个站点</span><span class="gdesc">'+esc(g.description)+'</span></div><div class="grid">'+cards+'</div></section>';
  }).join('')||'<div class="empty" style="margin-top:30px">没有找到匹配的站点，换个关键词试试。</div>';
