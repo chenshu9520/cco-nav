@@ -17,3 +17,4 @@ CCO 快捷导航站 — Cloudflare Worker + D1，复刻 NamesLink AI 设计，�
 - 管理员变量 `AUTH_USERNAME` / `AUTH_PASSWORD` / `AUTH_SECRET` 在 Cloudflare Worker 设置中配置，**不写进仓库**
 - 部署方式：`wrangler deploy`，或在 Cloudflare 控制台把 Worker 与本仓库连接自动部署
 - 已连接 Cloudflare Workers Builds，推送 main 自动部署到 cco.cc.cd。
+- 仓库已授权 Cloudflare Workers and Pages App，自动部署已启用。
