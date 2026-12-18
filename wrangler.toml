@@ -14,3 +14,5 @@ database_name = "cco-nav-db"
 database_id = "2dc0b6c3-b9dd-414e-abcb-29ec7d9bd3d4"
 
 # 管理员变量 AUTH_USERNAME / AUTH_PASSWORD / AUTH_SECRET 在 Cloudflare Worker 设置中配置，不写进仓库。
+[vars]
+AUTH_USERNAME = "admin"
