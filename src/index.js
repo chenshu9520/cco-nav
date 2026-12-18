@@ -140,7 +140,7 @@ document.getElementById('q').addEventListener('input',render);
 
 function homePage() {
   return shell('快捷导航 · CCO', `${HEADER}<main class="wrap">
-  <div class="hero"><div><h1>好站，<em>一处直达。</em></h1><p class="sub">常用网站按分组收好，打开就能点。所有人可看可直达，只有管理员登录后才能增删改。</p>
+  <div class="hero"><div><h1>好站，<em>直达。</em></h1><p class="sub">常用网站按分组收好，打开就能点。所有人可看可直达。</p>
   <div class="stats"><div><b id="statG">–</b><span>分组</span></div><div><b id="statS">–</b><span>站点</span></div><div><b>直达</b><span>点击即打开</span></div></div></div>
   <div class="searchbox"><label for="q">搜索站点</label><div class="searchrow"><input id="q" placeholder="输入名称、用途或网址…"><button onclick="document.getElementById('q').focus()">搜索</button></div><p class="muted" id="result"></p></div></div>
   <nav class="chips" id="chips"></nav><div id="main"><p class="muted">加载中…</p></div></main>
